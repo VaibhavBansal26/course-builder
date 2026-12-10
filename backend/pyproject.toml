@@ -1,0 +1,30 @@
+[project]
+name = "coursebuilder"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "VaibhavBansal26", email = "vaibhav.bansal945@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "alembic>=1.20.1",
+    "anthropic>=2.19.0",
+    "fastapi>=0.166.0",
+    "fastembed>=0.9.1",
+    "fsrs>=6.3.4",
+    "pgvector>=0.5.1",
+    "psycopg[binary]>=3.3.10",
+    "pydantic>=2.14.4",
+    "pymupdf>=2.2",
+    "python-multipart>=0.0.34",
+    "sqlalchemy>=2.1.10",
+    "uvicorn[standard]>=0.56.0",
+]
+
+[project.scripts]
+coursebuilder = "coursebuilder:main"
+
+[build-system]
+requires = ["uv_build>=0.12.2,<0.13.0"]
+build-backend = "uv_build"
